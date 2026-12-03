@@ -1,7 +1,13 @@
 {
-  "api_base": "https://mahzen-test.duckdns.org"
-  "sites": [
-    "http://localhost:3000",
-    "https://mahzen-test.duckdns.org"
+  "version": 1,
+  "servers": [
+    {
+      "name": "Yerel",
+      "api_base": "http://localhost:3000"
+    },
+    {
+      "name": "Test",
+      "api_base": "https://mahzen-test.duckdns.org"
+    }
   ]
 }
