@@ -2,6 +2,6 @@
   "api_base": "https://mahzen-test.duckdns.org" ,
   "sites": [
     "http://localhost:3000",
-    "https://mahzen-test.duckdns.org/"
+    "https://mahzen-test.duckdns.org"
   ]
 }
